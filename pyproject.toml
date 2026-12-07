@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loss-state-bidirectional"
+version = "0.1.0"
+description = "Three-stage per-sample asymmetric bidirectional gradient adjustment and loss-variance adaptive learning-rate controller"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["torch>=1.10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
